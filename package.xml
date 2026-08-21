@@ -22,6 +22,7 @@
   <depend>python3</depend>
   <depend>extor_msgs</depend>
   <depend>ranger_msgs</depend>
+  <depend>fenris_msgs</depend>
 
   <exec_depend>rosidl_default_runtime</exec_depend>
 
