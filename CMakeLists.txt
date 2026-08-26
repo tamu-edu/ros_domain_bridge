@@ -30,7 +30,8 @@ find_package(yaml_cpp_vendor REQUIRED)
 find_package(zstd_vendor REQUIRED)
 find_package(zstd REQUIRED)
 find_package(extor_msgs REQUIRED)
-find_package(ranger_msgs REQUIRED)
+# find_package(ranger_msgs REQUIRED)
+find_package(fenris_msgs REQUIRED)
 
 find_package(Python3 REQUIRED COMPONENTS Interpreter)
 
